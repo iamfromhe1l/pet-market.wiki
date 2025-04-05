@@ -13,3 +13,7 @@ Backend:
 * framework: NestJs
 * db: mongoDb Atlas
 * unit-testing: jest
+
+Deployment:
+* server: Ubuntu
+* containers: Docker
