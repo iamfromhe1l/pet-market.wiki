@@ -4,6 +4,7 @@ Frontend:
 * web-library: React
 * ui-kit: Tailwind + Shadcn
 * validation: zod
+* unit-testing: jest
 
 
 Backend:
@@ -11,3 +12,4 @@ Backend:
 * environment: NodeJs
 * framework: NestJs
 * db: mongoDb Atlas
+* unit-testing: jest
