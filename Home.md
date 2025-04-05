@@ -1,1 +1,2 @@
-Welcome to the pet-market wiki!
+Проект выполняется в соответствие с техническим заданием от заказчика: 
+[ТЗ](https://docs.yandex.ru/docs/view?url=ya-disk-public%3A%2F%2Fl%2BEenKkWDmBHlhAA1ETQfl9vpKse6xcWMb6QE7GMlZajpo19kTneIVh6Hw1SJDG8G7pWpVQYsubyrcajHimPFw%3D%3D%3A%2F%D1%82%D0%B7%2F%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20(2).docx&name=%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20(2).docx&nosw=1)
