@@ -5,7 +5,7 @@ Client-Server Architecture in monorepo:
 
 ## Api
 Communication between frontend and backend via api.
-Api stored in pet-market/backend/api.
-Api client - Bruno App
+* Api stored in pet-market/backend/api.
+* Api client - Bruno App
 
 
